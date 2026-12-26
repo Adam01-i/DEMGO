@@ -1,0 +1,10 @@
+# Dépôt vitrine : seuls README.md et docs/captures/ sont publiés.
+/*
+!/README.md
+!/.gitignore
+!/docs/
+/docs/*
+!/docs/captures/
+/docs/captures/*
+!/docs/captures/*.png
+!/docs/captures/README.md
